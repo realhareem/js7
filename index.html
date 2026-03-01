@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chess Board</title>
+
+<style>
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: #ccc;
+    }
+
+    .chessboard {
+        display: grid;
+        grid-template-columns: repeat(8, 70px);
+        grid-template-rows: repeat(8, 70px);
+        border: 5px solid black;
+        border-radius: 30px;
+        overflow: hidden;
+    }
+
+    .square {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 42px;
+        font-weight: bold;
+    }
+
+    .white-square {
+        background: white;
+        color: black; 
+    }
+
+    .black-square {
+        background: black;
+        color: white; 
+    }
+</style>
+</head>
+
+<body>
+
+<div class="chessboard">
+
+    <!-- Row 1 -->
+    <div class="square white-square">♜</div>
+    <div class="square black-square">♞</div>
+    <div class="square white-square">♝</div>
+    <div class="square black-square">♛</div>
+    <div class="square white-square">♚</div>
+    <div class="square black-square">♝</div>
+    <div class="square white-square">♞</div>
+    <div class="square black-square">♜</div>
+
+    <!-- Row 2 -->
+    <div class="square black-square">♟</div>
+    <div class="square white-square">♟</div>
+    <div class="square black-square">♟</div>
+    <div class="square white-square">♟</div>
+    <div class="square black-square">♟</div>
+    <div class="square white-square">♟</div>
+    <div class="square black-square">♟</div>
+    <div class="square white-square">♟</div>
+
+    <!-- Empty Rows -->
+    <div class="square white-square"></div>
+    <div class="square black-square"></div>
+    <div class="square white-square"></div>
+    <div class="square black-square"></div>
+    <div class="square white-square"></div>
+    <div class="square black-square"></div>
+    <div class="square white-square"></div>
+    <div class="square black-square"></div>
+
+    <div class="square black-square"></div>
+    <div class="square white-square"></div>
+    <div class="square black-square"></div>
+    <div class="square white-square"></div>
+    <div class="square black-square"></div>
+    <div class="square white-square"></div>
+    <div class="square black-square"></div>
+    <div class="square white-square"></div>
+
+    <div class="square white-square"></div>
+    <div class="square black-square"></div>
+    <div class="square white-square"></div>
+    <div class="square black-square"></div>
+    <div class="square white-square"></div>
+    <div class="square black-square"></div>
+    <div class="square white-square"></div>
+    <div class="square black-square"></div>
+
+    <div class="square black-square"></div>
+    <div class="square white-square"></div>
+    <div class="square black-square"></div>
+    <div class="square white-square"></div>
+    <div class="square black-square"></div>
+    <div class="square white-square"></div>
+    <div class="square black-square"></div>
+    <div class="square white-square"></div>
+
+    <!-- Row 7 -->
+    <div class="square white-square">♙</div>
+    <div class="square black-square">♙</div>
+    <div class="square white-square">♙</div>
+    <div class="square black-square">♙</div>
+    <div class="square white-square">♙</div>
+    <div class="square black-square">♙</div>
+    <div class="square white-square">♙</div>
+    <div class="square black-square">♙</div>
+
+    <!-- Row 8 -->
+    <div class="square black-square">♖</div>
+    <div class="square white-square">♘</div>
+    <div class="square black-square">♗</div>
+    <div class="square white-square">♕</div>
+    <div class="square black-square">♔</div>
+    <div class="square white-square">♗</div>
+    <div class="square black-square">♘</div>
+    <div class="square white-square">♖</div>
+
+</div>
+
+</body>
+</html>
